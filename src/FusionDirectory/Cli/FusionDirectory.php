@@ -58,7 +58,7 @@ class FusionDirectory extends Application
       'config_file'           => 'fusiondirectory.conf',
       'secrets_file'          => 'fusiondirectory.secrets',
       'fd_cache'              => '/var/cache/fusiondirectory',
-      'fd_smarty_path'        => '/usr/share/php/smarty3/Smarty.class.php',
+      'fd_smarty_path'        => '/usr/share/php/smarty4/Smarty.class.php',
       'fd_spool_dir'          => '/var/spool/fusiondirectory',
       'fd_log_dir'            => '/var/log/fusiondirectory',
       'orchestrator_srv_dir'  => '/srv/orchestrator',
