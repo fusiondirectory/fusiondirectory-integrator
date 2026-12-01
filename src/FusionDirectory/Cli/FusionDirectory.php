@@ -62,6 +62,7 @@ class FusionDirectory extends Application
       'fd_spool_dir'          => '/var/spool/fusiondirectory',
       'fd_log_dir'            => '/var/log/fusiondirectory',
       'orchestrator_srv_dir'  => '/srv/orchestrator',
+      'orchestrator_mail_dir' => '/var/cache/fusiondirectory/mailtemplate',
       'locale_dir'            => 'locale',
       'class_cache'           => 'class.cache',
       'locale_cache_dir'      => 'locale',
@@ -110,6 +111,7 @@ class FusionDirectory extends Application
       'locale_cache_dir' => $this->removeFinalSlash(str_replace($fd_cache . '/', '', LOCALE_DIR)),
       'tmp_dir'          => $this->removeFinalSlash(str_replace($fd_cache . '/', '', TEMP_DIR)),
       'template_dir'     => $this->removeFinalSlash(str_replace($fd_cache . '/', '', CONFIG_TEMPLATE_DIR)),
+      'orchestrator_mail_dir' => $this->removeFinalSlash(str_replace($fd_cache . '/', '', MAIL_HTML_DIR)),
       'fai_log_dir'      => $this->removeFinalSlash(str_replace($fd_cache . '/', '', FAI_LOG_DIR)),
       'class_cache'      => $this->removeFinalSlash(CLASS_CACHE),
     ];
