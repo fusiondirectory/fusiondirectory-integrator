@@ -62,7 +62,7 @@ class FusionDirectory extends Application
       'fd_spool_dir'          => '/var/spool/fusiondirectory',
       'fd_log_dir'            => '/var/log/fusiondirectory',
       'orchestrator_srv_dir'  => '/srv/orchestrator',
-      'orchestrator_mail_dir' => '/var/cache/fusiondirectory/mailtemplate',
+      'orchestrator_mail_dir' => 'mailtemplate',
       'locale_dir'            => 'locale',
       'class_cache'           => 'class.cache',
       'locale_cache_dir'      => 'locale',
