@@ -67,7 +67,6 @@ class FusionDirectory extends Application
       'class_cache'           => 'class.cache',
       'locale_cache_dir'      => 'locale',
       'tmp_dir'               => 'tmp',
-      'fai_log_dir'           => 'fai',
       'template_dir'          => 'template',
       'fd_schema_dir'         => '/etc/ldap/schema/fusiondirectory/'
     ];
@@ -112,7 +111,6 @@ class FusionDirectory extends Application
       'tmp_dir'          => $this->removeFinalSlash(str_replace($fd_cache . '/', '', TEMP_DIR)),
       'template_dir'     => $this->removeFinalSlash(str_replace($fd_cache . '/', '', CONFIG_TEMPLATE_DIR)),
       'orchestrator_mail_dir' => $this->removeFinalSlash(str_replace($fd_cache . '/', '', MAIL_HTML_DIR)),
-      'fai_log_dir'      => $this->removeFinalSlash(str_replace($fd_cache . '/', '', FAI_LOG_DIR)),
       'class_cache'      => $this->removeFinalSlash(CLASS_CACHE),
     ];
     foreach ($varsToSet as $var => $value) {
