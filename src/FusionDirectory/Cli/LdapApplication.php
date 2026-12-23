@@ -120,7 +120,10 @@ class LdapApplication extends FusionDirectory
     if ($this->verbose()) {
       printf('Connecting to LDAP at %s' . "\n", $this->getopt['ldapuri'][0] ?? $config['uri']);
     }
-    $this->ldap = new Ldap\Link($this->getopt['ldapuri'][0] ?? $config['uri']);
+    $this->ldap = new Ldap\Link(
+      $this->getopt['ldapuri'][0] ?? $config['uri'],
+      $config['tls']
+    );
     if (($this->getopt['saslmech'][0] ?? '') === '') {
       $this->ldap->bind(($this->getopt['binddn'][0] ?? $config['bind_dn']), ($this->getopt['bindpwd'][0] ?? $config['bind_pwd']));
     } else {
