@@ -72,7 +72,9 @@ class Link
     ldap_set_option($cid, LDAP_OPT_PROTOCOL_VERSION, 3);
 
     if ($this->tls) {
-      ldap_start_tls($cid);
+      if (ldap_start_tls($cid) !== TRUE) {
+        throw new Exception('Failed to start TLS on '.$this->hostname);
+      }
     }
 
     if (ldap_sasl_bind($cid, $binddn, $password, $mech, $realm, $authc_id, $authz_id, $props) !== TRUE) {
@@ -99,7 +101,9 @@ class Link
     ldap_set_option($cid, LDAP_OPT_PROTOCOL_VERSION, 3);
 
     if ($this->tls) {
-      ldap_start_tls($cid);
+      if (ldap_start_tls($cid) !== TRUE) {
+        throw new Exception('Failed to start TLS on '.$this->hostname);
+      }
     }
 
     $res = ldap_bind_ext($cid, $dn, $password, $controls);
