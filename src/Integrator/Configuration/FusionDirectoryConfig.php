@@ -23,9 +23,9 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\FusionDirectory;
+namespace FusionDirectory\Integrator\FusionDirectory;
 
-use FusionDirectory\Ldap\Link;
+use FusionDirectory\Integrator\Ldap\Link;
 
 /**
  * FusionDirectory Configuration class
@@ -43,7 +43,6 @@ class Configuration
     * @param string $scope   LDAP search scope: 'base' | 'one' | 'subtree'
     * @return array Each attributes
     *
-    * @throws \FusionDirectory\Ldap\Exception
     */
   public static function getFusionDirectoryConfigAttributes (Link $link, string $baseDn, string $scope = 'subtree'): array
   {

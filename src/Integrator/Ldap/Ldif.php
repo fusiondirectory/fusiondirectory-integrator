@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * This class parses LDIF data
@@ -71,7 +71,6 @@ class Ldif
   /**
    * @param array<int, LdifRecord> $entries
    * @param LdifRecord $entry
-   * @throws \FusionDirectory\Ldap\Exception
    */
   static protected function parseLine (
     int $lineNumber,
@@ -158,7 +157,6 @@ class Ldif
   }
 
   /**
-   * @throws \FusionDirectory\Ldap\Exception
    */
   static public function parseString (string $data): Ldif
   {
@@ -186,7 +184,6 @@ class Ldif
   }
 
   /**
-   * @throws \FusionDirectory\Ldap\Exception
    * @param resource $fh
    */
   static public function parseFromFileHandle ($fh): Ldif

@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * Standard OID lists, with description and associated RFC number

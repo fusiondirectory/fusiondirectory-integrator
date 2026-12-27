@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * Exception class thrown by \FusionDirectory\Ldap methods on errors

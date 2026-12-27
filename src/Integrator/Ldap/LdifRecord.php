@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * This class is used by Ldif to store record data

@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * This class parses LDAP ACLs in parts
@@ -70,7 +70,6 @@ class Acl
    * Acl constructor
    *
    * @param string $acl The ACL string from LDAP
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function __construct (string $acl)
   {
@@ -87,7 +86,6 @@ class Acl
 
   /**
    * @param array<string> $tokens
-   * @throws \FusionDirectory\Ldap\Exception
    */
   protected function parseTo (array $tokens, int $i): void
   {
@@ -130,7 +128,6 @@ class Acl
 
   /**
    * @param array<string> $tokens
-   * @throws \FusionDirectory\Ldap\Exception
    */
   protected function parseBy (array $tokens, int $i): void
   {

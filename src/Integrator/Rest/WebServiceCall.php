@@ -1,6 +1,7 @@
 <?php
 
-namespace FusionDirectory\Rest;
+namespace FusionDirectory\Integrator\Rest;
+
 class WebServiceCall
 {
   private $URL, $method, $token; //String

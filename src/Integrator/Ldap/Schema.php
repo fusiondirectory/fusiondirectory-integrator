@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * This class parses LDAP schemas
@@ -134,7 +134,6 @@ class Schema
   }
 
   /**
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public static function parseSchemaFile (string $cn, string $path): Schema
   {

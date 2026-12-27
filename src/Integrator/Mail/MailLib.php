@@ -1,6 +1,6 @@
 <?php
 
-namespace FusionDirectory\Mail;
+namespace FusionDirectory\Integrator\Mail;
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\SMTP;
