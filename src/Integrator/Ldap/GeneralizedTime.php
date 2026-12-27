@@ -23,9 +23,10 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
-use DateTime, DateTimeZone;
+use DateTime;
+use DateTimeZone;
 
 /**
  * Ldap\GeneralizedTime allows you to convert LDAP GeneralizedTime strings and PHP DateTime objects back and forth
@@ -40,7 +41,6 @@ class GeneralizedTime
   /**
    * @brief Convert from LDAP GeneralizedTime formatted string to DateTime object
    * @param string $string GeneralizedTime formatted string to convert
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public static function fromString (string $string): DateTime
   {

@@ -1,12 +1,12 @@
 <?php
 
-namespace FusionDirectory\Audit;
+namespace FusionDirectory\Integrator\Audit;
 
 // Simplify the base code by import (using) base php classes
 use DateTime;
 use DateTimeZone;
 use Exception;
-use FusionDirectory\Ldap;
+use FusionDirectory\Integrator\Ldap;
 
 class AuditLib
 {

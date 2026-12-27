@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * This class handles an LDAP connection towards an LDAP server.
@@ -59,7 +59,6 @@ class Link
    * Actually open the connection and bind to the LDAP server.
    * Uses SASL for the bind.
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function saslBind (string $binddn = '', string $password = '', string $mech = '', string $realm = '', string $authc_id = '', string $authz_id = '', string $props = ''): void
   {
@@ -88,7 +87,6 @@ class Link
    * Actually open the connection and bind to the LDAP server.
    *
    * @param array<array{oid:string,iscritical:bool,value:mixed}> $controls
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function bind (string $dn = '', string $password = '', array $controls = []): void
   {
@@ -126,7 +124,6 @@ class Link
    * @param string        $scope    One of 'base','one' or 'subtree'
    * @param array<array>  $controls Controls to pass along with the search
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function search (string $basedn, string $filter, array $attrs = [], string $scope = 'subtree', ?array $controls = NULL): Result
   {
@@ -151,7 +148,6 @@ class Link
    * @param array<string,string|array<string>> $attrs The attributes values to add
    * @param array<array>  $controls Controls to send along with the request
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function mod_add (string $dn, array $attrs, array $controls = []): Result
   {
@@ -178,7 +174,6 @@ class Link
    * @param array<string,string|array<string>> $attrs The attributes values to replace
    * @param array<array>  $controls Controls to send along with the request
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function mod_replace (string $dn, array $attrs, array $controls = []): Result
   {
@@ -205,7 +200,6 @@ class Link
    * @param array<string,string|array<string>> $attrs The attributes values to delete
    * @param array<array>  $controls Controls to send along with the request
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function mod_del (string $dn, array $attrs, array $controls = []): Result
   {
@@ -223,7 +217,6 @@ class Link
    * @param string        $dn       The LDAP node to delete
    * @param array<array>  $controls Controls to send along with the request
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function delete (string $dn, array $controls = []): Result
   {
@@ -242,7 +235,6 @@ class Link
    * @param array<string,string|array<string>> $attrs The attributes values to add
    * @param array<array>  $controls Controls to send along with the request
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function add (string $dn, array $attrs, array $controls = []): Result
   {
@@ -271,7 +263,6 @@ class Link
    * @param bool          $delete_old_rdn If true the old RDN value(s) is removed, else the old RDN value(s) is retained as non-distinguished values of the entry.
    * @param array<array>  $controls       Controls to send along with the request
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function rename (string $dn, string $new_rdn, string $new_parent, bool $delete_old_rdn, array $controls = []): Result
   {
@@ -288,7 +279,6 @@ class Link
    *
    * @return array<string,array<string,string|true|array<string>>> List of object classes with their properties, indexed by name
    *
-   * @throws \FusionDirectory\Ldap\Exception When an object class has no NAME or several
    */
   public function getObjectClasses (): array
   {

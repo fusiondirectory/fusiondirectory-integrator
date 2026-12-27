@@ -23,7 +23,7 @@
 
 declare(strict_types = 1);
 
-namespace FusionDirectory\Ldap;
+namespace FusionDirectory\Integrator\Ldap;
 
 /**
  * Result of an Ldap operation
@@ -83,7 +83,6 @@ class Result implements \Iterator,\Countable
    * @param \LDAP\Connection $link
    * @param \LDAP\Result $result
    *
-   * @throws \FusionDirectory\Ldap\Exception When ldap_parse_result fails
    */
   public function __construct ($link, $result)
   {
@@ -98,7 +97,6 @@ class Result implements \Iterator,\Countable
   /**
    * Assert that the result represents a successful LDAP operation, or throw an exception with the error message
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function assert (): void
   {
@@ -191,7 +189,6 @@ class Result implements \Iterator,\Countable
   /**
    * Throws if there was an error while iterating
    *
-   * @throws \FusionDirectory\Ldap\Exception
    */
   public function assertIterationWentFine (): void
   {
